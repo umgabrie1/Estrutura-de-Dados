@@ -26,7 +26,7 @@ class FilaPrioridade {
 
             NoFila atual = inicio;
 
-            while (atual.prox != null && atual.prox.prioridade >= prioridade) {
+            while (atual.prox != null && atual.prox.prioridade > prioridade) {
                 atual = atual.prox;
             }
 
